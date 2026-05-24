@@ -1,0 +1,48 @@
+h1{
+	text-align:center;
+	 color:darkblue;
+	 font-size:3em;
+}
+table{
+	cellpadding:50px;
+	color: darkblue;
+	text-align:center;
+	height:auto;
+	width:50%;
+	margin-bottom:40px;
+border-color:red;
+}
+ thead tr {
+            background-color: #009879;
+            color: #ffffff;
+            text-align: center;
+            color:darkblue;
+            
+}
+thead tr h2{
+        margin:0 0 0 0;
+ }
+table th,td {
+         padding: 10px 10px;
+ }
+tbody tr {
+       border-bottom: 1px ; color: red;
+            
+}
+tbody tr:nth-of-type(even) {
+       background-color: white;
+}
+tbody tr:last-of-type {
+    border-bottom: 2px solid #009879;
+}
+tbody  td{
+    height:-10px;
+}
+
+td{
+font-size:1.5em;
+}
+body{
+	background-color:rgb(144, 200, 202);
+	
+}

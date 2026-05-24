@@ -1,0 +1,51 @@
+.menu {
+	display:inline;
+    padding: 0;
+    list-style: none;
+}
+.menu li{
+    position: relative;
+    color:yellow;
+     font-size: 1.3em;
+}
+.menubar{
+	display:flex;
+	flex-wrap:wrap;
+    
+}
+.menu ul{
+    font-size: 13px;
+    margin:20px 0 0 0;
+    opacity: o;
+    visibility: hidden;
+    position: absolute;
+    
+    top: 46px;
+    left: o;
+    z-index:1;
+    background-color:rgb(175, 223, 226);
+    border-radius:3px;
+    transition: all .3s ease-in-out;
+}
+.menu li:hover> ul{
+    opacity: 1;
+    visibility: visible;
+    margin: 0;
+}
+
+.menu ul li{
+	
+    font: none;
+    display: block;
+    border: 0;
+    box-shadow: 0 1px 0 #111,  0 2px 0 #666;
+}
+.menu ul a{
+    margin-left:0px;
+    padding: 10px;
+    width: 100%;
+    display: block;
+    white-space: nowrap;
+    float: none;
+    
+}

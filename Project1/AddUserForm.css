@@ -1,0 +1,50 @@
+body {
+	background:url('bg.jpg') no-repeat;
+	background-color:rgb(144, 200, 202);
+	color: darkblue;
+}
+
+p {
+	color: maroon;
+	font-style: italic;
+	font-family: Arial, Verdana, Sans-serif;
+	font-size: 2em;
+}
+table {
+	border:1;
+	width:30%;
+	height:auto;
+	background-color:red;
+}
+td{
+	text-align:left;
+padding-top:60px;
+padding-bottom:60px;
+width:40px;
+height:70px;
+}
+#name{
+border-radius:5px;
+width:300px;
+height:40px;
+}
+#info{
+font-size:20px;
+border-color:black;
+border-style: double;
+color:darkblue;
+background-color:red;
+}
+button{
+width:150px;
+height:40px;
+color: red;
+border-radius:10px;
+border-style:double;
+border-color:red;
+}
+button:hover{
+color: white;
+border-color:black;
+background-color:red;
+}

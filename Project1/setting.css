@@ -1,0 +1,51 @@
+.container{
+    width: 100%;
+    height:auto;
+    margin-top: 80px;
+    color:rgb(20, 9, 235);
+    font-style: oblique;
+}
+.btn{
+    width: 15%;
+    height: 50px;
+    font-size: 1.5em;
+    margin-bottom: 20px;
+    border-radius: 8px;
+}
+.changeLan{
+    margin: 20px 0 20px 0;
+    
+}
+.changeLan a{
+	text-decoration:none;
+}
+table{
+    width: 50%;
+    font-size: 2em;
+    color:rgb(20, 9, 235);
+    font-style: oblique;
+}
+table .info{
+    width: 100%;
+    height: 40px;
+    font-size: 20px;
+   
+}
+.btnChange{
+    font-size: 23px;
+    width:50%;
+    height:38px;
+    border-radius: 5px;
+}
+.changepw{
+    margin-top: 50px;
+    color:rgb(20, 9, 235);
+    font-style: oblique;
+    
+}
+info{
+	color:rgb(20, 9, 235);
+}
+body{
+    text-align: center;
+}

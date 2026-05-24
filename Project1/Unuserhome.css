@@ -1,0 +1,84 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins',sans-serif;
+}
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: url('play.jpg') no-repeat;
+    background-size:cover ;
+    background-position: center;
+}
+header{
+    position: absolute;
+    top:0;
+    left: 0;
+    width: 100%;
+    padding: 20px 100px;
+    background: rgb(175, 223, 226);
+    align-items: center;
+    z-index: 99;
+    margin-buttom:50px;
+}
+.navigation a {
+    position: relative;
+    font-size: 1.3em;
+    color:yellow;
+    text-decoration: none;
+    font-weight: 500;
+    margin-left: 40px ;
+    
+}
+
+.navigation a::after{
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: -6px;
+    width: 100%;
+    height: 3px;
+    background: white;
+    border-radius: 5px;
+    transform: scaleX(0);
+    transform-origin: right;
+    transition: transform .5s;
+}
+
+.navigation a:hover::after{
+    transform-origin: left;
+    transform: scaleX(1);
+}
+.maincontainer{
+	margin-top:100px;
+	width:100%;
+	height:auto;
+	display:flex;
+	flex-wrap:wrap;
+	gap:30px;
+	margin-left:30px;
+}
+.row{
+	text-align:center;
+	width:20%;
+	height:auto;
+	border:2px;
+	border-radius:5px;
+	margin:20px;
+	background-color:#dcd9cd;
+	box-shadow: 1px 1px 10px rgba(198, 189, 248, 0.825); 
+}
+.row:hover{
+	width:21%;
+	height:auto;
+	margin:12.5px;
+	box-shadow: 5px 5px 10px rgba(198, 189, 248, 0.825); 
+}
+
+.row img{
+	width:270px;
+	height:361px;
+}
